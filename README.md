@@ -119,7 +119,7 @@ One of my apps gets the stage each week. It changes by itself.
 <!--SPOTLIGHT:START-->
 
 <p align="center">
-<a href="https://github.com/Shamilimanuel/Akasha-Terminal"><img alt="This week&#x27;s spotlight: Akasha Terminal, 4 stars. A calm dashboard for my Genshin account." src="art/spotlight.svg" width="100%"></a>
+<a href="https://github.com/Shamilimanuel/Courier"><img alt="This week&#x27;s spotlight: Courier, 4 stars. Text, clipboard and files between my devices." src="art/spotlight.svg" width="100%"></a>
 </p>
 
 <!--SPOTLIGHT:END-->
@@ -243,7 +243,7 @@ They are also character cards. The **element** says what kind of app it is, and 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="art/activity-light.svg">
-  <img alt="Public activity on GitHub over the last 31 days: 22 events in total." src="art/activity-light.svg" width="720">
+  <img alt="Public activity on GitHub over the last 31 days: 11 events in total." src="art/activity-light.svg" width="720">
 </picture>
 </p>
 
@@ -263,7 +263,7 @@ They are also character cards. The **element** says what kind of app it is, and 
 <!--NOTE:START-->
 
 <p align="center">
-<img alt="Note of the day: Read the error message. It is usually right." src="art/note.svg" width="460">
+<img alt="Note of the day: Make it work first. Then make it pretty." src="art/note.svg" width="460">
 </p>
 
 <!--NOTE:END-->
