@@ -119,7 +119,7 @@ One of my apps gets the stage each week. It changes by itself.
 <!--SPOTLIGHT:START-->
 
 <p align="center">
-<a href="https://github.com/Shamilimanuel/Courier"><img alt="This week&#x27;s spotlight: Courier, 4 stars. Text, clipboard and files between my devices." src="art/spotlight.svg" width="100%"></a>
+<a href="https://github.com/Shamilimanuel/Housecall"><img alt="This week&#x27;s spotlight: Housecall, 4 stars. Finds and fixes PC problems. Looks first." src="art/spotlight.svg" width="100%"></a>
 </p>
 
 <!--SPOTLIGHT:END-->
@@ -243,7 +243,7 @@ They are also character cards. The **element** says what kind of app it is, and 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="art/activity-light.svg">
-  <img alt="Public activity on GitHub over the last 31 days: 6 events in total." src="art/activity-light.svg" width="720">
+  <img alt="Public activity on GitHub over the last 31 days: 7 events in total." src="art/activity-light.svg" width="720">
 </picture>
 </p>
 
@@ -263,7 +263,7 @@ They are also character cards. The **element** says what kind of app it is, and 
 <!--NOTE:START-->
 
 <p align="center">
-<img alt="Note of the day: Every big app starts as one ugly button." src="art/note.svg" width="460">
+<img alt="Note of the day: Night is just daytime with better lighting." src="art/note.svg" width="460">
 </p>
 
 <!--NOTE:END-->
@@ -275,7 +275,7 @@ They are also character cards. The **element** says what kind of app it is, and 
 
 | Project | What it is | Last updated |
 | --- | --- | --- |
-| [Housecall](https://github.com/Shamilimanuel/Housecall) | Finds and fixes PC problems at the client's desk | 2 days ago |
+| [Housecall](https://github.com/Shamilimanuel/Housecall) | Finds and fixes PC problems at the client's desk | 3 days ago |
 | [Toolbelt](https://github.com/Shamilimanuel/Toolbelt) | One Windows app for everyday tools | 4 weeks ago |
 | [Seelie](https://github.com/Shamilimanuel/Launcher) | Seelie: an Android home-screen launcher with live wallpapers, an A-Z app list, a night... | 5 weeks ago |
 | [Terminal](https://github.com/Shamilimanuel/Terminal) | A custom look for Windows Terminal and PowerShell | 5 weeks ago |
