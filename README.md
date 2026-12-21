@@ -119,7 +119,7 @@ One of my apps gets the stage each week. It changes by itself.
 <!--SPOTLIGHT:START-->
 
 <p align="center">
-<a href="https://github.com/Shamilimanuel/Launcher"><img alt="This week&#x27;s spotlight: Seelie, 4 stars. My own Android home screen, written in Kotlin." src="art/spotlight.svg" width="100%"></a>
+<a href="https://github.com/Shamilimanuel/Toolbelt"><img alt="This week&#x27;s spotlight: Toolbelt, 5 stars. Every tool I used to need a website for." src="art/spotlight.svg" width="100%"></a>
 </p>
 
 <!--SPOTLIGHT:END-->
@@ -263,7 +263,7 @@ They are also character cards. The **element** says what kind of app it is, and 
 <!--NOTE:START-->
 
 <p align="center">
-<img alt="Note of the day: Ship the small thing. Polish it tomorrow." src="art/note.svg" width="460">
+<img alt="Note of the day: A tidy folder is a waypoint you can trust." src="art/note.svg" width="460">
 </p>
 
 <!--NOTE:END-->
@@ -275,7 +275,7 @@ They are also character cards. The **element** says what kind of app it is, and 
 
 | Project | What it is | Last updated |
 | --- | --- | --- |
-| [Housecall](https://github.com/Shamilimanuel/Housecall) | Finds and fixes PC problems at the client's desk | 11 days ago |
+| [Housecall](https://github.com/Shamilimanuel/Housecall) | Finds and fixes PC problems at the client's desk | 12 days ago |
 | [Toolbelt](https://github.com/Shamilimanuel/Toolbelt) | One Windows app for everyday tools | 6 weeks ago |
 | [Seelie](https://github.com/Shamilimanuel/Launcher) | Seelie: an Android home-screen launcher with live wallpapers, an A-Z app list, a night... | 7 weeks ago |
 | [Terminal](https://github.com/Shamilimanuel/Terminal) | A custom look for Windows Terminal and PowerShell | 7 weeks ago |
