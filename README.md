@@ -263,7 +263,7 @@ They are also character cards. The **element** says what kind of app it is, and 
 <!--NOTE:START-->
 
 <p align="center">
-<img alt="Note of the day: Read the error message. It is usually right." src="art/note.svg" width="460">
+<img alt="Note of the day: Make it work first. Then make it pretty." src="art/note.svg" width="460">
 </p>
 
 <!--NOTE:END-->
