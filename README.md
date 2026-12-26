@@ -263,7 +263,7 @@ They are also character cards. The **element** says what kind of app it is, and 
 <!--NOTE:START-->
 
 <p align="center">
-<img alt="Note of the day: A good name saves an hour of explaining." src="art/note.svg" width="460">
+<img alt="Note of the day: Back up first. Then be brave." src="art/note.svg" width="460">
 </p>
 
 <!--NOTE:END-->
