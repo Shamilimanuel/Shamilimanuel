@@ -119,7 +119,7 @@ One of my apps gets the stage each week. It changes by itself.
 <!--SPOTLIGHT:START-->
 
 <p align="center">
-<a href="https://github.com/Shamilimanuel/Toolbelt"><img alt="This week&#x27;s spotlight: Toolbelt, 5 stars. Every tool I used to need a website for." src="art/spotlight.svg" width="100%"></a>
+<a href="https://github.com/Shamilimanuel/Reveille"><img alt="This week&#x27;s spotlight: Reveille, 5 stars. Wake or shut down my PC from my phone." src="art/spotlight.svg" width="100%"></a>
 </p>
 
 <!--SPOTLIGHT:END-->
@@ -263,7 +263,7 @@ They are also character cards. The **element** says what kind of app it is, and 
 <!--NOTE:START-->
 
 <p align="center">
-<img alt="Note of the day: Learn one small thing every single day." src="art/note.svg" width="460">
+<img alt="Note of the day: Small apps, big feelings. Pick one and finish it." src="art/note.svg" width="460">
 </p>
 
 <!--NOTE:END-->
