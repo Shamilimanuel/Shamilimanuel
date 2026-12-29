@@ -263,7 +263,7 @@ They are also character cards. The **element** says what kind of app it is, and 
 <!--NOTE:START-->
 
 <p align="center">
-<img alt="Note of the day: Small apps, big feelings. Pick one and finish it." src="art/note.svg" width="460">
+<img alt="Note of the day: Dark mode is not a setting. It is a way of life." src="art/note.svg" width="460">
 </p>
 
 <!--NOTE:END-->
@@ -278,8 +278,8 @@ They are also character cards. The **element** says what kind of app it is, and 
 | [Housecall](https://github.com/Shamilimanuel/Housecall) | Finds and fixes PC problems at the client's desk | 2 weeks ago |
 | [Toolbelt](https://github.com/Shamilimanuel/Toolbelt) | One Windows app for everyday tools | 7 weeks ago |
 | [Seelie](https://github.com/Shamilimanuel/Launcher) | Seelie: an Android home-screen launcher with live wallpapers, an A-Z app list, a night... | 8 weeks ago |
-| [Terminal](https://github.com/Shamilimanuel/Terminal) | A custom look for Windows Terminal and PowerShell | 8 weeks ago |
-| [Akasha-Terminal](https://github.com/Shamilimanuel/Akasha-Terminal) | A night-and-gold dashboard for a Genshin Impact account | 8 weeks ago |
+| [Terminal](https://github.com/Shamilimanuel/Terminal) | A custom look for Windows Terminal and PowerShell | 30 Oct 2026 |
+| [Akasha-Terminal](https://github.com/Shamilimanuel/Akasha-Terminal) | A night-and-gold dashboard for a Genshin Impact account | 30 Oct 2026 |
 
 <!--RECENT:END-->
 
